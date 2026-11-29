@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-11-27T15:19:21Z",
+  "generated": "2026-11-29T11:00:30Z",
   "plugins": [
     {
       "id": "sportarr",
@@ -11,7 +11,7 @@
       "versions": [
         {
           "api": "1.0",
-          "changes": "https://github.com/skjaere/nzstreamer/releases/tag/plugin-sportarr-v0.1.1",
+          "changes": "https://github.com/skjaere/nzstreamer/releases/tag/plugin-sportarr-v0.2.0",
           "libs": {
             "activity-compose": "1.13.0",
             "compose-bom": "2026.06.01",
@@ -22,13 +22,13 @@
             "slf4j-api": "2.0.20"
           },
           "minSdk": 26,
-          "released": "2026-11-27",
-          "sha256": "e0854414f44520d5ec312dfd738601099ee4af9db89eb3ac52ca59dc98351a8e",
-          "size": 416410,
+          "released": "2026-11-29",
+          "sha256": "e133e94e0533c9ccfa90145db7a01de66ebd9f8c82e0ea50f4704493edfeb0ad",
+          "size": 512614,
           "targetSdk": 36,
-          "url": "https://github.com/skjaere/nzstreamer/releases/download/plugin-sportarr-v0.1.1/sportarr.apk",
-          "versionCode": 10100,
-          "versionName": "0.1.1"
+          "url": "https://github.com/skjaere/nzstreamer/releases/download/plugin-sportarr-v0.2.0/sportarr.apk",
+          "versionCode": 20000,
+          "versionName": "0.2.0"
         }
       ],
       "withdrawn": []
